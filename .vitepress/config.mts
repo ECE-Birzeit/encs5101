@@ -20,6 +20,18 @@ export default withPwa(defineConfig({
     'Step-by-step guides for the ENCS5101 Microprocessor and Embedded Systems Laboratory at Birzeit University.',
   srcExclude: ['README.md'],
   cleanUrls: true,
+
+  vite: {
+    resolve: {
+      alias: [
+        // "On this page" with foldable sections (theme/components/CollapsibleOutline.vue)
+        {
+          find: /^.*\/VPDocAsideOutline\.vue$/,
+          replacement: fileURLToPath(new URL('./theme/components/CollapsibleOutline.vue', import.meta.url)),
+        },
+      ],
+    },
+  },
   lastUpdated: true,
 
   head: [
