@@ -115,9 +115,9 @@ The **ADC** (analog-to-digital converter) turns a voltage on pins A0–A15 into 
 | --- | --- |
 | Reading from voltage | `reading = Vin × 1023 / 5` |
 | Voltage from reading | `Vin = reading × 5.0 / 1023` |
-| Resolution | 5 V / 1023 ≈ **4.9 mV** per step |
+| Resolution | $5\ \text{V} / 1023 \approx \mathbf{4.9}$ mV per step |
 
-For example, 2.3 V reads as 2.3 × 1023 / 5 ≈ 470. Write `5.0`, not `5`, or the division is done in integers and gives 0.
+For example, 2.3 V reads as $2.3 \times 1023 / 5 \approx 470$. Write `5.0`, not `5`, or the division is done in integers and gives 0.
 
 ### The TMP36 temperature sensor
 

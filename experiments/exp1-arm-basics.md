@@ -148,7 +148,7 @@ When it reaches `STOP`, `R3` should hold 211 (`0xD3`).
 
 ### Example 2: memory
 
-Load two constants from flash, compute (a + b − 1) × 4, and store the result in a RAM variable.
+Load two constants from flash, compute $(a + b - 1) \times 4$, and store the result in a RAM variable.
 
 <<< @/snippets/exp1/example2.s{asm}
 
@@ -178,7 +178,12 @@ Write `convertF2CandC2F.s`:
 1. Put a Fahrenheit temperature, say 70, in `R0`, and leave its Celsius equivalent in `R1`.
 2. Put a Celsius temperature, say 22, in `R2`, and leave its Fahrenheit equivalent in `R3`.
 
-C = 5 × (F − 32) ÷ 9  F = 9 × C ÷ 5 + 32
+$$
+\begin{aligned}
+C &= 5 \times (F - 32) \div 9 \\
+F &= 9 \times C \div 5 + 32
+\end{aligned}
+$$
 
 Build it, fix any errors, and step through it watching the registers.
 

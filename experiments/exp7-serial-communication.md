@@ -225,7 +225,7 @@ Master board (put your LCD's address in it):
 :::
 
 ::: details Check your numbers
-- High byte 3 and low byte 255 give 3 × 256 + 255 = **1023**, which is **5.00 V**.
+- High byte 3 and low byte 255 give $3 \times 256 + 255 = \mathbf{1023}$, which is **5.00 V**.
 - With the knob in the middle, the reading is about **512**: high byte 2, low byte 0, about **2.50 V**.
 - With the knob at the GND end, both bytes are 0 and the LCD shows **0.00 V**.
 :::

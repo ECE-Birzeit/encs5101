@@ -38,7 +38,9 @@ The motor supply and the Arduino must have their **GND connected together**. Wit
 
 `analogWrite(pin, value)` on a `~` pin does not output a voltage between 0 and 5 V. It switches the pin fully on and off about 490 times a second. The fraction of each period the pin is `HIGH` is the **duty cycle**:
 
-**duty = T<sub>on</sub> / (T<sub>on</sub> + T<sub>off</sub>) = value / 255**
+$$
+\text{duty} = \frac{T_\text{on}}{T_\text{on} + T_\text{off}} = \frac{\text{value}}{255}
+$$
 
 | `value` | 0 | 64 | 127 | 191 | 255 |
 | --- | --- | --- | --- | --- | --- |
