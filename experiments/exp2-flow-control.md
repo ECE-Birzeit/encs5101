@@ -3,6 +3,7 @@ title: Flow Control Instructions
 description: Compare instructions, condition codes, branches and loops on the Cortex-M4, and walking byte strings and word arrays in memory.
 short: "Flow Control"
 manual: "/ENCS5101-Manual.pdf#page=19"
+pinout: false   # Keil simulator, no board: no Pinout button
 ---
 
 # Flow Control Instructions

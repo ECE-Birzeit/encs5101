@@ -36,12 +36,12 @@ A microcontroller is a CPU, flash, RAM and peripherals (timers, ADC, serial port
 | On-board LED | Pin 13, labelled **L** |
 | Current per pin | 20 mA recommended, 40 mA absolute maximum |
 
-![Arduino Mega 2560 pinout](/images/exp3/mega-pinout.webp)
+![Arduino Mega 2560 pinout](/images/pinout/mega-headers.webp)
 
 ::: details The double header: pins D22–D53
 The two-row header at the end of the board carries pins 22–53, with even numbers in one row and odd in the other. Example 3 wires the keypad here.
 
-![Arduino Mega 2560 pins D22 to D53](/images/exp3/mega-pinout-d22-d53.webp)
+![Arduino Mega 2560 pins D22 to D53](/images/pinout/mega-d22-d53.webp)
 :::
 
 <small>Pinout diagrams © Arduino, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Full version: [A000067 pinout (PDF)](https://docs.arduino.cc/resources/pinouts/A000067-full-pinout.pdf).</small>

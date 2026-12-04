@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 170" width="640" height="170" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif"><title>LabVIEW on the PC sends a command over USB to the LINX firmware on the Mega, which sets the pin and replies</title><rect width="640" height="170" fill="#fff"/>
+<rect x="20" y="30" width="200" height="110" rx="10" fill="#fff" stroke="#24292f" stroke-width="2"/>
+<text x="120" y="58" text-anchor="middle" font-size="15" font-weight="700" fill="#24292f">PC</text>
+<text x="120" y="86" text-anchor="middle" font-size="13.5" fill="#24292f">Your VI in LabVIEW</text>
+<text x="120" y="108" text-anchor="middle" font-size="12.5" fill="#57606a">LINX blocks</text>
+<rect x="420" y="30" width="200" height="110" rx="10" fill="#fff" stroke="#00878F" stroke-width="2"/>
+<text x="520" y="58" text-anchor="middle" font-size="15" font-weight="700" fill="#24292f">Arduino Mega</text>
+<text x="520" y="86" text-anchor="middle" font-size="13.5" fill="#24292f">LINX firmware</text>
+<text x="520" y="108" text-anchor="middle" font-size="12.5" fill="#57606a">pin 13, A0, ...</text>
+<line x1="222" y1="70" x2="410" y2="70" stroke="#00878F" stroke-width="2.5"/><path d="M418 70 l-10 -6 v12 z" fill="#00878F"/>
+<text x="320" y="60" text-anchor="middle" font-size="12.5" fill="#24292f">command: "pin 13 HIGH"</text>
+<line x1="418" y1="104" x2="230" y2="104" stroke="#57606a" stroke-width="2" stroke-dasharray="6 4"/><path d="M222 104 l10 -6 v12 z" fill="#57606a"/>
+<text x="320" y="124" text-anchor="middle" font-size="12.5" fill="#57606a">reply: "done" or a reading</text>
+<text x="320" y="158" text-anchor="middle" font-size="12" fill="#57606a">USB cable (serial port, COMx)</text>
+</svg>
