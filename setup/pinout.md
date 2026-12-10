@@ -59,3 +59,6 @@ A `HIGH` output is 5 V. Keep each pin to 20 mA (40 mA is the absolute maximum), 
 | | I²C LCD, second board | 20 (SDA), 21 (SCL) |
 | | Button, LED, potentiometer | 2, 8, A0 |
 | [8. LabVIEW](/experiments/exp8-labview) | On-board LED, LDR divider | 13, A0 |
+| [9. Elevator](/experiments/exp9-elevator) | Kit buttons, sensors (PA0–PA7) | 30–37 |
+| | Kit motor, square LEDs, floor LEDs (PC0–PC7) | 38–45 |
+| | 7-segment display (Lab work 2) | 22–28 (PA0–PA6) |
