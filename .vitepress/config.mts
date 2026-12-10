@@ -93,6 +93,7 @@ export default withPwa(defineConfig({
       downloads: [
             { text: 'Keil MDK', link: 'https://www.keil.arm.com/mdk-community/' },
             { text: 'Arduino IDE', link: 'https://www.arduino.cc/en/software' },
+            { text: 'Raspberry Pi Imager', link: 'https://www.raspberrypi.com/software/' },
             // `base` by hand: a sidebar item with target '_blank' counts as external,
             // so VitePress does not prefix it for us.
             { text: 'Full Lab Manual (PDF)', link: `${base}ENCS5101-Manual.pdf`, target: '_blank' },
@@ -103,6 +104,8 @@ export default withPwa(defineConfig({
             { text: 'Arduino Mega 2560 Docs', link: 'https://docs.arduino.cc/hardware/mega-2560/' },
             { text: 'Arduino Mega Full Pinout (PDF)', link: 'https://docs.arduino.cc/resources/pinouts/A000067-full-pinout.pdf' },
             { text: 'Arduino Language Reference', link: 'https://docs.arduino.cc/language-reference/' },
+            { text: 'gpiozero Documentation', link: 'https://gpiozero.readthedocs.io/' },
+            { text: 'Raspberry Pi GPIO Pinout', link: 'https://pinout.xyz/' },
             { text: 'ATmega2560 Datasheet', link: 'https://ww1.microchip.com/downloads/en/devicedoc/atmel-2549-8-bit-avr-microcontroller-atmega640-1280-1281-2560-2561_datasheet.pdf' },
       ],
     }),

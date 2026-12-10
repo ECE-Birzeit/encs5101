@@ -8,7 +8,7 @@ description: The ENCS5101 experiments, in order, with their manual chapters.
 Each guide replaces the matching chapter of the [department manual](/ENCS5101-Manual.pdf){target="_blank"}. It keeps what you need in the lab and drops the rest. Set up the tools in the [Setup Guide](/setup/) before your first lab.
 
 <!-- The cards are built from the pages in this folder -->
-<ExperimentIndex lab="encs5101" :planned="[{ n: 9, title: 'Elevator Control System', topics: 'The MDA-007 elevator kit: DC motor, photo-interrupter position sensing, limit switches' }, { n: 10, title: 'Introduction to Raspberry Pi', topics: 'Linux on a single-board computer, GPIO from Python' }]" />
+<ExperimentIndex lab="encs5101" />
 
 ::: info
 Lab work is graded by your TA during the session. The **Lab work** section at the end of each guide is the work you hand in, not a worked solution.
