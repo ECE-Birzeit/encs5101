@@ -34,6 +34,8 @@ npm run preview    # serve the built site
 | `public/ENCS5101-Manual.pdf` | The department's ten experiment PDFs merged into one file |
 | `.vitepress/config.mts` | Site config: nav, sidebar, search, link previews |
 
+The theme's shared components, the sidebar and link-preview code and the offline-app check come from [lab-core](https://github.com/ECE-Birzeit/lab-core), which every lab site can use. Its version is pinned in `package.json`. To change shared code, change it there, publish a release, then point this site at it.
+
 ## Contributing
 
 Found a mistake? Click **Edit this page on GitHub** at the bottom of any page, or [open an issue](https://github.com/ECE-Birzeit/encs5101/issues/new/choose). The [contributing guide](https://github.com/ECE-Birzeit/.github/blob/main/CONTRIBUTING.md) covers writing style and pull requests.
